@@ -113,7 +113,7 @@ namespace games
                 SmtpClient istemci = new SmtpClient();
 
                 // GMAIL AYARLARI (Şifreni tekrar girmeyi unutma)
-                istemci.Credentials = new NetworkCredential("tatosman000@gmail.com", "aezjmvnnnlhnluig");
+                istemci.Credentials = new NetworkCredential("tatosman000@gmail.com", "ŞİFRE");
                 istemci.Port = 587;
                 istemci.Host = "smtp.gmail.com";
                 istemci.EnableSsl = true;
